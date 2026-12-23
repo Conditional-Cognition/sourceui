@@ -36,7 +36,11 @@ import net.minecraft.world.level.block.StonecutterBlock;
 import net.minecraft.world.level.block.TntBlock;
 import net.minecraft.world.level.block.TorchBlock;
 
+import net.neoforged.fml.ModList;
+
 public final class BucketedUIClassifier {
+    private static final boolean CREATE_LOADED = ModList.get().isLoaded("create");
+    private static final boolean HL2_ARSENAL_LOADED = ModList.get().isLoaded("hl2arsenal");
 
     private static final Set<ResourceLocation> BUCKET_4_IDS = Set.of(
         ResourceLocation.withDefaultNamespace("egg"),
@@ -51,13 +55,23 @@ public final class BucketedUIClassifier {
     public static int classify(ItemStack stack) {
         if (stack.isEmpty()) return 6;
 
+        if (HL2_ARSENAL_LOADED) {
+            int hlpBucket = TaczHLPCompat.classify(stack);
+            if (hlpBucket != -1) return hlpBucket;
+        }
+        if (CREATE_LOADED) {
+            int hlpBucket = CreateCompat.classify(stack);
+            if (hlpBucket != -1) return hlpBucket;
+        }
+
         Item item = stack.getItem();
         ResourceLocation id = BuiltInRegistries.ITEM.getKey(item);
 
         if (item instanceof SwordItem
             || item instanceof AxeItem
             || item instanceof MaceItem
-            || item instanceof TridentItem) {
+            || item instanceof TridentItem
+        ) {
             return 1;
         }
 
