@@ -8,5 +8,6 @@
   "hud.sourceui.hazard.toxin.subtitle": "ADMINISTERING ANTIDOTE",
   "hud.sourceui.hazard.radiation.title": "LETHAL RADIATION DETECTED",
   "hud.sourceui.hazard.radiation.subtitle": "WITHDRAW FROM SOURCE",
-  "hud.sourceui.vitals.o2": "O2"
+  "hud.sourceui.vitals.o2": "O2",
+  "screen.sourceui.block_selector": "Block Selector"
 }
