@@ -1,0 +1,12 @@
+{
+  "sourceui.config.mode": "Source-ify Strength",
+  "hud.sourceui.hazard.fire.title": "HEAT DAMAGE DETECTED",
+  "hud.sourceui.hazard.fire.subtitle": "WITHDRAW FROM FLAME",
+  "hud.sourceui.hazard.oxygen.title": "OXYGEN DEPLETED",
+  "hud.sourceui.hazard.oxygen.subtitle": "REPLENISH TANK",
+  "hud.sourceui.hazard.toxin.title": "NEUROTOXIN DETECTED",
+  "hud.sourceui.hazard.toxin.subtitle": "ADMINISTERING ANTIDOTE",
+  "hud.sourceui.hazard.radiation.title": "LETHAL RADIATION DETECTED",
+  "hud.sourceui.hazard.radiation.subtitle": "WITHDRAW FROM SOURCE",
+  "hud.sourceui.vitals.o2": "O2"
+}
