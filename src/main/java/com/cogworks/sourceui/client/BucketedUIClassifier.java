@@ -66,11 +66,19 @@ public final class BucketedUIClassifier {
 
         Item item = stack.getItem();
         ResourceLocation id = BuiltInRegistries.ITEM.getKey(item);
-
-        if (item instanceof SwordItem
+        String path = id.getPath();
+        if (   item instanceof SwordItem
             || item instanceof AxeItem
             || item instanceof MaceItem
             || item instanceof TridentItem
+            || stack.is(ItemTags.SWORDS)
+            || stack.is(ItemTags.AXES)
+            || path.contains("sword") && !stack.has(DataComponents.FOOD)
+            || path.contains("alibur")
+            || path.contains("halberd")
+            || path.contains("scythe")
+            || path.contains("katana")
+            || path.contains("spear")
         ) {
             return 1;
         }

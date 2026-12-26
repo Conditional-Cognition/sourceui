@@ -16,7 +16,7 @@ public class ClientConfig {
         ModConfigSpec.Builder builder = new ModConfigSpec.Builder();
         MODE = builder
             .translation("sourceui.config.mode")
-            .defineEnum("source_mode", SourceUIMode.MINIMAL);
+            .defineEnum("source_mode", SourceUIMode.NORMAL);
         SPEC = builder.build();
     }
 }
